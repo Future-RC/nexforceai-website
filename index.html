@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexForce AI — Intelligent Solutions, Beautifully Engineered</title>
+  <meta name="description" content="NexForce AI — building intelligent, elegant software. AI, automation, and enterprise solutions crafted with care." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="NexForce AI" />
+  <meta property="og:description" content="Intelligent solutions, beautifully engineered." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nexforceai.com" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mark"></span>
+        NexForce<span class="accent">AI</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#work">Expertise</a>
+        <a href="#projects">Work</a>
+        <a href="#contact" class="nav__cta">Get in touch</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">✦ Welcome to NexForce AI</p>
+        <h1 class="hero__title">
+          <span class="reveal" style="--d:0.05s">Intelligent solutions,</span>
+          <span class="reveal gradient-text" style="--d:0.15s">beautifully engineered.</span>
+        </h1>
+        <p class="hero__subtitle reveal" style="--d:0.3s">
+          I design and build AI-driven products and enterprise automation —
+          turning complex problems into elegant, reliable software.
+        </p>
+        <div class="hero__actions reveal" style="--d:0.45s">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Let's talk →</a>
+        </div>
+
+        <div class="hero__stats reveal" style="--d:0.6s">
+          <div class="stat">
+            <span class="stat__num" data-count="8">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Years building</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="40">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Projects shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="100">0</span><span class="stat__plus">%</span>
+            <span class="stat__label">Built with care</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="scroll-hint__mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__tag">01 — About</span>
+        <h2 class="section__title">Engineering meets imagination</h2>
+      </div>
+      <div class="about">
+        <p class="about__lead reveal">
+          I'm <strong>[Your Name]</strong>, the mind behind NexForce AI. I blend deep
+          engineering with a designer's eye to build software that feels effortless.
+        </p>
+        <p class="reveal" style="--d:0.1s">
+          From intelligent automation and AI integrations to polished, enterprise-grade
+          platforms, I care about the details that make products a joy to use — the smooth
+          transitions, the fast load, the interface that just makes sense.
+        </p>
+        <p class="reveal" style="--d:0.2s">
+          Replace this text with your own story. Tell people who you are, what you love
+          building, and why they should work with you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Expertise / Services -->
+    <section class="section" id="work">
+      <div class="section__head reveal">
+        <span class="section__tag">02 — Expertise</span>
+        <h2 class="section__title">What I do</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-tilt>
+          <div class="card__icon">🤖</div>
+          <h3>AI &amp; Automation</h3>
+          <p>Integrating LLMs, building intelligent workflows, and automating the tedious so teams can focus on what matters.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:0.1s">
+          <div class="card__icon">⚡</div>
+          <h3>Enterprise Platforms</h3>
+          <p>Robust, scalable systems on Salesforce and modern web stacks — architected to last and easy to maintain.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:0.2s">
+          <div class="card__icon">✨</div>
+          <h3>Product &amp; Design</h3>
+          <p>Interfaces with smooth motion and thoughtful detail. Design that's not just pretty, but genuinely usable.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:0.3s">
+          <div class="card__icon">🚀</div>
+          <h3>Consulting</h3>
+          <p>From idea to launch — strategy, architecture, and hands-on delivery to get your product out the door.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__tag">03 — Selected Work</span>
+        <h2 class="section__title">Things I've built</h2>
+      </div>
+      <div class="projects">
+        <a href="#" class="project reveal">
+          <div class="project__media project__media--1"></div>
+          <div class="project__body">
+            <span class="project__cat">AI · Web</span>
+            <h3>Project One</h3>
+            <p>A short description of the project — the problem, your solution, and the impact. Swap in your real work.</p>
+            <span class="project__link">View project →</span>
+          </div>
+        </a>
+        <a href="#" class="project reveal" style="--d:0.1s">
+          <div class="project__media project__media--2"></div>
+          <div class="project__body">
+            <span class="project__cat">Automation</span>
+            <h3>Project Two</h3>
+            <p>A short description of the project — the problem, your solution, and the impact. Swap in your real work.</p>
+            <span class="project__link">View project →</span>
+          </div>
+        </a>
+        <a href="#" class="project reveal" style="--d:0.2s">
+          <div class="project__media project__media--3"></div>
+          <div class="project__body">
+            <span class="project__cat">Platform</span>
+            <h3>Project Three</h3>
+            <p>A short description of the project — the problem, your solution, and the impact. Swap in your real work.</p>
+            <span class="project__link">View project →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="contact__inner reveal">
+        <span class="section__tag">04 — Contact</span>
+        <h2 class="contact__title">Let's build something <span class="gradient-text">remarkable</span>.</h2>
+        <p class="contact__text">Have a project in mind, or just want to say hi? I'd love to hear from you.</p>
+        <a href="mailto:hello@nexforceai.com" class="btn btn--primary btn--lg">hello@nexforceai.com</a>
+        <div class="contact__socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="X">X / Twitter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> NexForce AI. Crafted with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
