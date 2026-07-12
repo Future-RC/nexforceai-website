@@ -11,6 +11,9 @@
   <meta property="og:description" content="Custom Salesforce solutions, beautifully engineered." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nexforceai.com" />
+  <meta property="og:image" content="https://nexforceai.com/assets/nexforceai-logo.webp" />
+
+  <link rel="icon" type="image/webp" href="assets/nexforceai-logo.webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -53,10 +56,11 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero__content">
-        <p class="hero__eyebrow reveal">✦ Salesforce Development &amp; Consulting</p>
+        <img src="assets/nexforceai-logo.webp" alt="NexForce AI logo" class="hero__logo reveal" width="380" />
+        <p class="hero__eyebrow reveal" style="--d:0.1s">✦ Salesforce Development &amp; Consulting</p>
         <h1 class="hero__title">
-          <span class="reveal" style="--d:0.05s">Salesforce solutions,</span>
-          <span class="reveal gradient-text" style="--d:0.15s">beautifully engineered.</span>
+          <span class="reveal" style="--d:0.2s">Salesforce solutions,</span>
+          <span class="reveal gradient-text" style="--d:0.3s">beautifully engineered.</span>
         </h1>
         <p class="hero__subtitle reveal" style="--d:0.3s">
           NexForce AI is a Salesforce development company. We design, build, and scale
@@ -94,21 +98,21 @@
       <p class="clients__label reveal">Trusted by teams at</p>
       <div class="marquee">
         <div class="marquee__track">
-          <span>Hewlett Packard Enterprise</span>
-          <span>DXC Technology</span>
-          <span>BlackLine</span>
-          <span>Brillio</span>
-          <span>LG Ads</span>
-          <span>Miaforce</span>
-          <span>UKG</span>
+          <img src="assets/logos/hpe.svg" alt="Hewlett Packard Enterprise" />
+          <img src="assets/logos/dxc.svg" alt="DXC Technology" />
+          <img src="assets/logos/blackline.png" alt="BlackLine" />
+          <img src="assets/logos/brillio.svg" alt="Brillio" />
+          <img src="assets/logos/lg.svg" alt="LG Ads" />
+          <span class="txt-logo">Miaforce</span>
+          <img src="assets/logos/ukg.svg" alt="UKG" />
           <!-- duplicate for a seamless loop -->
-          <span aria-hidden="true">Hewlett Packard Enterprise</span>
-          <span aria-hidden="true">DXC Technology</span>
-          <span aria-hidden="true">BlackLine</span>
-          <span aria-hidden="true">Brillio</span>
-          <span aria-hidden="true">LG Ads</span>
-          <span aria-hidden="true">Miaforce</span>
-          <span aria-hidden="true">UKG</span>
+          <img src="assets/logos/hpe.svg" alt="" aria-hidden="true" />
+          <img src="assets/logos/dxc.svg" alt="" aria-hidden="true" />
+          <img src="assets/logos/blackline.png" alt="" aria-hidden="true" />
+          <img src="assets/logos/brillio.svg" alt="" aria-hidden="true" />
+          <img src="assets/logos/lg.svg" alt="" aria-hidden="true" />
+          <span class="txt-logo" aria-hidden="true">Miaforce</span>
+          <img src="assets/logos/ukg.svg" alt="" aria-hidden="true" />
         </div>
       </div>
     </section>
@@ -175,33 +179,30 @@
         <h2 class="section__title">Recent projects</h2>
       </div>
       <div class="projects">
-        <a href="#" class="project reveal">
+        <article class="project reveal">
           <div class="project__media project__media--1"></div>
           <div class="project__body">
             <span class="project__cat">Certinia · PSA</span>
-            <h3>Enterprise PSA Implementation</h3>
-            <p>Add a short summary of a real project here — the challenge, what we built, and the result.</p>
-            <span class="project__link">View project →</span>
+            <h3>Certinia Solutioning</h3>
+            <p>Solutioning and delivery on Certinia (PSA) — project accounting, resource management, and billing shaped around real enterprise workflows.</p>
           </div>
-        </a>
-        <a href="#" class="project reveal" style="--d:0.1s">
+        </article>
+        <article class="project reveal" style="--d:0.1s">
           <div class="project__media project__media--2"></div>
           <div class="project__body">
-            <span class="project__cat">Integration · API</span>
-            <h3>System Integration Platform</h3>
-            <p>Add a short summary of a real project here — the challenge, what we built, and the result.</p>
-            <span class="project__link">View project →</span>
+            <span class="project__cat">Salesforce · Spiff</span>
+            <h3>Spiff Designer</h3>
+            <p>Designing commission and incentive plans in Salesforce Spiff — turning complex comp logic into clean, automated calculations.</p>
           </div>
-        </a>
-        <a href="#" class="project reveal" style="--d:0.2s">
+        </article>
+        <article class="project reveal" style="--d:0.2s">
           <div class="project__media project__media--3"></div>
           <div class="project__body">
-            <span class="project__cat">Lightning · LWC</span>
-            <h3>Custom Lightning App</h3>
-            <p>Add a short summary of a real project here — the challenge, what we built, and the result.</p>
-            <span class="project__link">View project →</span>
+            <span class="project__cat">Integration · Slack</span>
+            <h3>Salesforce–Slack Integration</h3>
+            <p>Connecting Salesforce and Slack for real-time alerts, record actions, and smoother collaboration across teams.</p>
           </div>
-        </a>
+        </article>
       </div>
     </section>
 
@@ -213,9 +214,8 @@
         <p class="contact__text">Have a Salesforce project in mind? Tell us about it — we'd love to help.</p>
         <a href="mailto:arjitsp@nexforceai.com" class="btn btn--primary btn--lg">arjitsp@nexforceai.com</a>
         <div class="contact__socials">
-          <a href="#" aria-label="GitHub">GitHub</a>
-          <a href="#" aria-label="LinkedIn">LinkedIn</a>
-          <a href="#" aria-label="X">X / Twitter</a>
+          <a href="https://www.linkedin.com/in/arjit-singh-parihar-064686bb/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://github.com/Future-RC" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
         </div>
       </div>
     </section>
