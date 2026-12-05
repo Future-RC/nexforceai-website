@@ -317,3 +317,51 @@ a { color: inherit; text-decoration: none; }
   .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ============================================================
+   v2 — specialist positioning (certs, offers, case studies, steps)
+   ============================================================ */
+.section__lead { color: var(--muted); font-size: 1.08rem; margin-top: 14px; max-width: 640px; }
+.section--tight { padding-top: 40px; }
+
+.certs { padding: 10px 28px 40px; max-width: var(--maxw); margin: 0 auto; }
+.certs__list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.certs__list li { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 8px 16px; font-size: 0.88rem; color: var(--text); }
+.certs__list li:last-child { color: var(--accent-2); border-color: rgba(255,214,10,0.35); }
+
+.offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 22px; }
+.offer { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px 26px; display: flex; flex-direction: column; gap: 12px; transition: transform 0.5s var(--ease), background 0.3s, border-color 0.3s; }
+.offer:hover { background: var(--surface-2); border-color: rgba(255,214,10,0.35); }
+.offer h3 { font-size: 1.25rem; }
+.offer > p { color: var(--muted); font-size: 0.96rem; }
+.offer__tag { position: absolute; top: -12px; left: 22px; background: var(--grad); color: var(--ink); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 12px; border-radius: 999px; }
+.offer__list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 0.92rem; }
+.offer__list li { padding-left: 22px; position: relative; }
+.offer__list li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.offer__meta { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border); color: var(--accent-2) !important; font-weight: 600; font-size: 0.88rem !important; }
+
+.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 26px; }
+.case { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: transform 0.5s var(--ease), border-color 0.3s; }
+.case:hover { transform: translateY(-6px); border-color: rgba(255,255,255,0.2); }
+.case__flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 22px 24px; background: linear-gradient(135deg, rgba(255,214,10,0.14), rgba(255,184,0,0.04)); border-bottom: 1px solid var(--border); }
+.case__flow span { background: var(--bg-soft); border: 1px solid rgba(255,214,10,0.35); border-radius: 8px; padding: 6px 10px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+.case__flow i { font-style: normal; color: var(--accent); font-weight: 700; }
+.case__body { padding: 22px 26px 26px; display: flex; flex-direction: column; gap: 10px; }
+.case__body h3 { font-size: 1.3rem; }
+.case__body p { color: var(--muted); font-size: 0.95rem; }
+.case__body b { color: var(--text); font-weight: 600; }
+.case__result { color: var(--accent-2) !important; font-weight: 600; }
+
+.steps { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; counter-reset: none; }
+.step { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; }
+.step__n { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--grad); color: var(--ink); font-weight: 700; font-family: 'Space Grotesk', sans-serif; margin-bottom: 14px; }
+.step h3 { font-size: 1.12rem; margin-bottom: 6px; }
+.step p { color: var(--muted); font-size: 0.94rem; }
+
+.footer__note { margin-top: 6px; font-size: 0.78rem; opacity: 0.7; }
+
+@media (max-width: 760px) {
+  .case__flow span { white-space: normal; }
+  .certs__list li { font-size: 0.8rem; padding: 6px 12px; }
+}
+.stat__val { display: flex; align-items: baseline; }
