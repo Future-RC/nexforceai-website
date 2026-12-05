@@ -1,25 +1,25 @@
 /* ============================================================
    NexForce AI — interactions
+   Motion is opt-in: everything renders in its final state first.
    ============================================================ */
 (function () {
   'use strict';
 
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motionOK = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
 
-  /* --- Footer year --- */
+  /* Footer year */
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* --- Sticky nav: add .scrolled after a little scroll --- */
+  /* Sticky nav hairline */
   const nav = document.getElementById('nav');
-  const onScroll = () => {
-    if (window.scrollY > 40) nav.classList.add('scrolled');
-    else nav.classList.remove('scrolled');
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  if (nav) {
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
 
-  /* --- Mobile menu toggle --- */
+  /* Mobile menu */
   const toggle = document.getElementById('navToggle');
   const links = document.getElementById('navLinks');
   if (toggle && links) {
@@ -27,86 +27,55 @@
       links.classList.toggle('open', open);
       toggle.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     };
     toggle.addEventListener('click', () => setOpen(!links.classList.contains('open')));
     links.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   }
 
-  /* --- Scroll reveal via IntersectionObserver --- */
-  const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !prefersReduced) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
-    );
-    revealEls.forEach((el) => io.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('visible'));
-  }
-
-  /* --- Animated stat counters --- */
-  const counters = document.querySelectorAll('.stat__num');
-  const runCounter = (el) => {
-    const target = parseInt(el.dataset.count, 10) || 0;
-    if (prefersReduced) { el.textContent = target; return; }
-    const duration = 1600;
-    let start = null;
-    const step = (ts) => {
-      if (!start) start = ts;
-      const p = Math.min((ts - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3); // easeOutCubic
-      el.textContent = Math.round(target * eased);
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
+  /* Count-up helper (text only; final value is already in the HTML) */
+  const countUp = (el, to, { delay = 0, duration = 1200, pre = '', suf = '' } = {}) => {
+    if (!motionOK) return;
+    el.textContent = pre + '0' + suf;
+    setTimeout(() => {
+      let start = null;
+      const step = (ts) => {
+        if (start === null) start = ts;
+        const p = Math.min((ts - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + Math.round(to * eased) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }, delay);
   };
-  if ('IntersectionObserver' in window) {
-    const cio = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) { runCounter(entry.target); cio.unobserve(entry.target); }
-        });
-      },
-      { threshold: 0.6 }
-    );
-    counters.forEach((c) => cio.observe(c));
-  } else {
-    counters.forEach(runCounter);
-  }
 
-  /* --- Mouse-follow spotlight --- */
-  const spotlight = document.querySelector('.spotlight');
-  if (spotlight && !prefersReduced && window.matchMedia('(pointer: fine)').matches) {
-    let raf = null;
-    window.addEventListener('mousemove', (e) => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        spotlight.style.setProperty('--mx', e.clientX + 'px');
-        spotlight.style.setProperty('--my', e.clientY + 'px');
-        raf = null;
-      });
+  /* Hero Gantt: plays once on load (~5s), Replay restarts it */
+  const app = document.getElementById('ganttDemo');
+  const replay = document.getElementById('replay');
+  const play = () => {
+    if (!app || !motionOK) return;
+    app.classList.remove('is-playing');
+    void app.offsetWidth; // restart CSS animations
+    app.classList.add('is-playing');
+    app.querySelectorAll('.app__foot b[data-to]').forEach((b) => {
+      countUp(b, Number(b.dataset.to), { delay: 2900, duration: 900, pre: b.dataset.pre || '', suf: b.dataset.suf || '' });
     });
-  }
+  };
+  play();
+  if (replay) replay.addEventListener('click', play);
 
-  /* --- Subtle 3D tilt on cards --- */
-  if (!prefersReduced && window.matchMedia('(pointer: fine)').matches) {
-    document.querySelectorAll('[data-tilt]').forEach((card) => {
-      const strength = 8; // max degrees
-      card.addEventListener('mousemove', (e) => {
-        const r = card.getBoundingClientRect();
-        const px = (e.clientX - r.left) / r.width - 0.5;
-        const py = (e.clientY - r.top) / r.height - 0.5;
-        card.style.transform =
-          `translateY(-8px) rotateX(${(-py * strength).toFixed(2)}deg) rotateY(${(px * strength).toFixed(2)}deg)`;
+  /* Results band counters, when scrolled into view */
+  const nums = document.querySelectorAll('[data-count]');
+  if (motionOK && 'IntersectionObserver' in window && nums.length) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        countUp(entry.target, Number(entry.target.dataset.count), { duration: 1400 });
+        io.unobserve(entry.target);
       });
-      card.addEventListener('mouseleave', () => { card.style.transform = ''; });
-    });
+    }, { threshold: 0.6 });
+    nums.forEach((n) => io.observe(n));
   }
 })();

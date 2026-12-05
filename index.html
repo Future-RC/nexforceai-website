@@ -3,338 +3,410 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NexForce AI — Certinia PSA, Agentforce &amp; Revenue Cloud Specialists</title>
-  <meta name="description" content="NexForce AI fixes, builds and automates Certinia PSA, Revenue Cloud and Agentforce for professional-services companies — from closed deal to delivered project to invoice." />
+  <title>NexForce AI — Certinia PSA &amp; Salesforce Specialists</title>
+  <meta name="description" content="NexForce AI fixes, builds and automates Certinia PSA for professional-services teams. A signed deal becomes a running project — tasks, milestones, budget, resources and billing — automatically." />
 
-  <!-- Open Graph / social preview -->
-  <meta property="og:title" content="NexForce AI — Certinia PSA, Agentforce &amp; Revenue Cloud Specialists" />
-  <meta property="og:description" content="Closed deal to running project, automatically. Certinia PSA, Revenue Cloud and Agentforce specialists." />
+  <meta property="og:title" content="NexForce AI — Closed deal to running project, automatically" />
+  <meta property="og:description" content="Certinia PSA specialists. We fix, build and automate PSA so projects, resources and billing set themselves up the moment a deal closes." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nexforceai.com" />
-  <meta property="og:image" content="https://nexforceai.com/assets/nexforceai-logo.webp" />
+  <meta property="og:image" content="https://nexforceai.com/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#F7F4EE" />
 
-  <link rel="icon" type="image/webp" href="assets/nexforceai-logo.webp" />
-
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Animated background layers -->
-  <div class="bg" aria-hidden="true">
-    <div class="orb orb--1"></div>
-    <div class="orb orb--2"></div>
-    <div class="orb orb--3"></div>
-    <div class="grid-overlay"></div>
-  </div>
-  <div class="spotlight" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Navigation -->
   <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="#home" class="nav__logo">
-        <span class="nav__logo-mark"></span>
-        NexForce<span class="accent">AI</span>
+    <div class="nav__inner wrap">
+      <a href="#home" class="logo" aria-label="NexForce AI home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="lg-nav" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5A0A"/><stop offset="1" stop-color="#FFB21A"/></linearGradient></defs>
+          <rect width="40" height="40" rx="11" fill="url(#lg-nav)"/>
+          <path class="logo__n" d="M11 29V12l16 16V11" />
+          <path class="logo__arrow" d="M22 16l5-5 5 5" />
+        </svg>
+        <span class="logo__word">NexForce<span>AI</span></span>
       </a>
 
-      <nav class="nav__links" id="navLinks">
+      <nav class="nav__links" id="navLinks" aria-label="Main">
         <a href="#offers">Services</a>
         <a href="health-check.html">Health Check</a>
         <a href="#projects">Case studies</a>
         <a href="#process">How we work</a>
         <a href="#about">About</a>
-        <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="nav__cta">Book a call</a>
+        <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--dark btn--sm">Book a call</a>
       </nav>
 
-      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="hero" id="home">
-      <div class="hero__content">
-        <img src="assets/nexforceai-logo.webp" alt="NexForce AI logo" class="hero__logo reveal" width="300" />
-        <p class="hero__eyebrow reveal" style="--d:0.1s">✦ Certinia PSA · Agentforce · Revenue Cloud</p>
-        <h1 class="hero__title">
-          <span class="reveal" style="--d:0.2s">Closed deal to running project,</span>
-          <span class="reveal gradient-text" style="--d:0.3s">automatically.</span>
-        </h1>
-        <p class="hero__subtitle reveal" style="--d:0.3s">
-          We fix, build and automate Certinia PSA, Revenue Cloud and Agentforce for
-          professional-services teams. Projects, resources, schedules and billing set
-          themselves up the moment a deal closes.
-        </p>
-        <div class="hero__actions reveal" style="--d:0.45s">
-          <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--primary">Book a free 20-min call</a>
-          <a href="#projects" class="btn btn--ghost">See case studies →</a>
+      <div class="hero__grid wrap">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Certinia PSA &amp; Salesforce specialists</p>
+          <h1 class="hero__title">Closed deal to running project, <em>automatically.</em></h1>
+          <p class="hero__lead">
+            We fix, build and automate Certinia PSA for professional-services teams.
+            The moment a deal closes, the project builds itself — tasks, milestones,
+            budget, resource requests and billing — and stays healthy after go-live.
+          </p>
+          <div class="hero__actions">
+            <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--dark">Book a free 20-min call <span aria-hidden="true">→</span></a>
+            <a href="health-check.html" class="btn btn--line">PSA Health Check</a>
+          </div>
+          <ul class="hero__proof">
+            <li><b>100+</b> live projects rebuilt</li>
+            <li><b>0</b> logged hours lost</li>
+            <li><b>10</b> Salesforce certifications</li>
+          </ul>
         </div>
 
-        <div class="hero__stats reveal" style="--d:0.6s">
-          <div class="stat">
-            <span class="stat__val"><span class="stat__num" data-count="8">0</span><span class="stat__plus">+</span></span>
-            <span class="stat__label">Years of Salesforce</span>
+        <figure class="hero__demo">
+          <div class="app" id="ganttDemo" role="img" aria-label="Animated illustration: a signed order creates a Certinia PSA project. Task bars appear on a Gantt chart, consultants are assigned, a go-live billing milestone is added and the today marker moves forward.">
+            <div class="app__bar">
+              <span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="app__title">PSA · Project Gantt</span>
+              <span class="app__live">Auto-built</span>
+            </div>
+
+            <div class="app__toast">
+              <span class="toast__icon" aria-hidden="true">✓</span>
+              <span>Order <b>ORD-10482</b> signed → project created from template</span>
+              <span class="toast__time">0.8s</span>
+            </div>
+
+            <div class="gantt">
+              <div class="g-weeks" aria-hidden="true"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span></div>
+
+              <div class="g-label" style="--i:0"><i style="--c:var(--c-orange)"></i>Kickoff &amp; discovery</div>
+              <div class="g-track"><span class="g-bar" style="--i:0;--s:0;--w:1.5;--p:1;--c:var(--c-orange)"><b class="g-av">PM</b></span></div>
+
+              <div class="g-label" style="--i:1"><i style="--c:var(--c-orange)"></i>Solution design</div>
+              <div class="g-track"><span class="g-bar" style="--i:1;--s:1;--w:2;--p:.85;--c:var(--c-orange)"><b class="g-av">SA</b></span></div>
+
+              <div class="g-label" style="--i:2"><i style="--c:var(--c-teal)"></i>Build &amp; configure</div>
+              <div class="g-track"><span class="g-bar" style="--i:2;--s:2.5;--w:3;--p:.4;--c:var(--c-teal)"><b class="g-av">DV</b></span></div>
+
+              <div class="g-label" style="--i:3"><i style="--c:var(--c-teal)"></i>Data migration</div>
+              <div class="g-track"><span class="g-bar" style="--i:3;--s:3.5;--w:2;--p:.15;--c:var(--c-teal)"><b class="g-av">DE</b></span></div>
+
+              <div class="g-label" style="--i:4"><i style="--c:var(--c-indigo)"></i>UAT &amp; training</div>
+              <div class="g-track"><span class="g-bar" style="--i:4;--s:5.5;--w:1.6;--p:0;--c:var(--c-indigo)"><b class="g-av">QA</b></span></div>
+
+              <div class="g-label" style="--i:5"><i class="is-ms"></i>Go-live</div>
+              <div class="g-track"><span class="g-ms" style="--s:7.3"></span><span class="g-ms-tag" style="--s:7.3">Billing milestone</span></div>
+
+              <div class="g-now" aria-hidden="true"><span>Today</span></div>
+            </div>
+
+            <div class="app__foot">
+              <div><small>Tasks</small><b data-to="24">24</b></div>
+              <div><small>Milestones</small><b data-to="3">3</b></div>
+              <div><small>Resource requests</small><b data-to="5">5</b></div>
+              <div><small>Budget</small><b data-to="148" data-pre="$" data-suf="k">$148k</b></div>
+            </div>
           </div>
-          <div class="stat">
-            <span class="stat__val"><span class="stat__num" data-count="6">0</span><span class="stat__plus">+</span></span>
-            <span class="stat__label">Years of Certinia PSA</span>
-          </div>
-          <div class="stat">
-            <span class="stat__val"><span class="stat__num" data-count="10">0</span></span>
-            <span class="stat__label">Salesforce certifications</span>
-          </div>
-        </div>
+          <figcaption class="hero__caption">
+            <span>Illustration of an automated Certinia PSA org.</span>
+            <button type="button" class="replay" id="replay">↻ Replay</button>
+          </figcaption>
+        </figure>
       </div>
-
-      <a href="#offers" class="scroll-hint" aria-label="Scroll down">
-        <span class="scroll-hint__mouse"><span></span></span>
-      </a>
     </section>
 
-    <!-- Certifications strip -->
+    <!-- Certifications -->
     <section class="certs" aria-label="Salesforce certifications">
-      <p class="clients__label reveal">Certified by Salesforce</p>
-      <ul class="certs__list reveal" style="--d:0.1s">
-        <li>Platform Developer II</li>
-        <li>Data Architect</li>
-        <li>Identity &amp; Access Management Architect</li>
-        <li>OmniStudio Developer</li>
-        <li>AI Specialist (Agentforce)</li>
-        <li>+5 more</li>
-      </ul>
+      <div class="wrap certs__inner">
+        <p class="certs__label">Certified by Salesforce</p>
+        <ul class="certs__list">
+          <li>Platform Developer II</li>
+          <li>Data Architect</li>
+          <li>Identity &amp; Access Management Architect</li>
+          <li>OmniStudio Developer</li>
+          <li>AI Specialist (Agentforce)</li>
+          <li>+5 more</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Certinia flow -->
+    <section class="section flow" id="flow">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="section__tag">The Certinia lifecycle</span>
+          <h2 class="section__title">Every hand-off, <em>connected.</em></h2>
+          <p class="section__lead">Most PSA pain lives in the gaps between these steps. We make each one trigger the next — with checks, retries and alerts when something goes wrong.</p>
+        </div>
+
+        <div class="flow__track">
+          <div class="flow__line" aria-hidden="true"><span class="flow__fill"></span></div>
+          <ol class="flow__nodes">
+            <li style="--n:0">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>
+              <b>Closed Won</b><small>Opportunity</small>
+            </li>
+            <li style="--n:1">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5"/></svg></span>
+              <b>Order</b><small>Signed &amp; activated</small>
+            </li>
+            <li style="--n:2">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M4 12h13M4 18h7"/></svg></span>
+              <b>Project</b><small>Built from template</small>
+            </li>
+            <li style="--n:3">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
+              <b>Resource request</b><small>Role, skills, dates</small>
+            </li>
+            <li style="--n:4">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+              <b>Assignment</b><small>Consultant staffed</small>
+            </li>
+            <li style="--n:5">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+              <b>Timecard</b><small>Hours &amp; actuals</small>
+            </li>
+            <li style="--n:6">
+              <span class="flow__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 9h6M9 13h4"/></svg></span>
+              <b>Billing event</b><small>Ready to invoice</small>
+            </li>
+          </ol>
+        </div>
+      </div>
     </section>
 
     <!-- Offers -->
     <section class="section" id="offers">
-      <div class="section__head reveal">
-        <span class="section__tag">01 — Services</span>
-        <h2 class="section__title">Fixed scope. Clear price. Fast start.</h2>
-        <p class="section__lead">Four ways to work with us. Every one starts with a free 30-minute call.</p>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="section__tag">Services</span>
+          <h2 class="section__title">Fixed scope. Clear price. <em>Fast start.</em></h2>
+          <p class="section__lead">Four ways to work together. Every one starts with a free 20-minute call.</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile--feature reveal">
+            <div class="tile__top">
+              <span class="badge">Most popular</span>
+              <span class="tile__meta">2 weeks · first week free</span>
+            </div>
+            <h3>Certinia PSA Health Check</h3>
+            <p>We review your PSA org and tell you exactly what's slowing projects, schedules and billing down — and the order to fix it in.</p>
+            <div class="findings" aria-label="Sample findings">
+              <p class="findings__title">Sample findings</p>
+              <ul>
+                <li><span class="sev sev--high">High</span>Assignment trigger runs twice per save — CPU limit at 40 rows</li>
+                <li><span class="sev sev--med">Medium</span>14 templates create projects without billing milestones</li>
+                <li><span class="sev sev--win">Quick win</span>Schedule recalc blocked by missing field access</li>
+              </ul>
+            </div>
+            <a href="health-check.html" class="tile__link">See what's included <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="tile reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h10M10 6l6 6-6 6"/><path d="M20 5v14"/></svg></span>
+            <h3>Quote-to-Project Automation</h3>
+            <p>A closed deal creates the project — template tasks, milestones, budget, team and resource requests — with no manual setup.</p>
+            <span class="tile__meta">Fixed price · 3–6 weeks</span>
+          </article>
+
+          <article class="tile reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="4"/><circle cx="9.5" cy="12" r="1.2"/><circle cx="14.5" cy="12" r="1.2"/><path d="M12 3v3"/></svg></span>
+            <h3>Agentforce Pilot in 3 Weeks</h3>
+            <p>One AI agent your team actually uses — case summaries, handoff notes or project status answers — built on your data.</p>
+            <span class="tile__meta">Fixed price · 3 weeks</span>
+          </article>
+
+          <article class="tile reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Certinia Support Retainer</h3>
+            <p>A senior Certinia engineer on call for fixes, enhancements and releases — without hiring full-time.</p>
+            <span class="tile__meta">Monthly · cancel anytime</span>
+          </article>
+        </div>
       </div>
-      <div class="offers">
-        <article class="offer reveal" data-tilt>
-          <span class="offer__tag">Most popular</span>
-          <h3>Certinia PSA Health Check</h3>
-          <p>We review your PSA org and tell you exactly what's slowing projects, schedules and billing down — and how to fix it.</p>
-          <ul class="offer__list">
-            <li>Triggers, flows, sharing and limits review</li>
-            <li>Data quality: projects, assignments, schedules</li>
-            <li>Upgrade-readiness check</li>
-            <li>Written report + walkthrough video</li>
-          </ul>
-          <a href="health-check.html" class="offer__link">See what's included →</a>
-          <p class="offer__meta">Fixed price · 2 weeks · first week free</p>
-        </article>
-        <article class="offer reveal" data-tilt style="--d:0.1s">
-          <h3>Quote-to-Project Automation</h3>
-          <p>A closed deal creates the project — template tasks, milestones, budget, resource requests and team — with no manual setup.</p>
-          <ul class="offer__list">
-            <li>CPQ / Revenue Cloud → Certinia PSA</li>
-            <li>Template selection by product</li>
-            <li>Retry tools and error alerts</li>
-          </ul>
-          <p class="offer__meta">Fixed price · 3–6 weeks</p>
-        </article>
-        <article class="offer reveal" data-tilt style="--d:0.2s">
-          <h3>Agentforce Pilot in 3 Weeks</h3>
-          <p>One AI agent your team actually uses — case summaries, handoff notes or project status answers — built on your data.</p>
-          <ul class="offer__list">
-            <li>Use-case workshop</li>
-            <li>Working agent in your sandbox</li>
-            <li>Guardrails, testing and rollout plan</li>
-          </ul>
-          <p class="offer__meta">Fixed price · 3 weeks</p>
-        </article>
-        <article class="offer reveal" data-tilt style="--d:0.3s">
-          <h3>Certinia Support Retainer</h3>
-          <p>A senior Certinia engineer on call for fixes, enhancements and releases, without hiring full-time.</p>
-          <ul class="offer__list">
-            <li>Bug fixes and small enhancements</li>
-            <li>Release and deployment help</li>
-            <li>Monthly hours, roll-over allowed</li>
-          </ul>
-          <p class="offer__meta">Monthly · cancel anytime</p>
-        </article>
+    </section>
+
+    <!-- Numbers -->
+    <section class="numbers" aria-label="Results">
+      <div class="wrap numbers__grid">
+        <div class="num"><b><span data-count="100">100</span>+</b><span>live PSA projects rebuilt on current templates</span></div>
+        <div class="num"><b><span data-count="0">0</span></b><span>logged hours lost during repairs</span></div>
+        <div class="num"><b><span data-count="10">10</span></b><span>Salesforce certifications</span></div>
+        <div class="num"><b>Weeks</b><span>not months, to a stable PSA org</span></div>
       </div>
     </section>
 
     <!-- Case studies -->
     <section class="section" id="projects">
-      <div class="section__head reveal">
-        <span class="section__tag">02 — Case studies</span>
-        <h2 class="section__title">Real problems we've solved</h2>
-        <p class="section__lead">Delivered for enterprise software and services companies. Client names are kept private.</p>
-      </div>
-      <div class="cases">
-        <article class="case reveal">
-          <div class="case__flow" aria-hidden="true">
-            <span>Closed deal</span><i>→</i><span>Project</span><i>→</i><span>Tasks &amp; milestones</span><i>→</i><span>Budget</span><i>→</i><span>Resource requests</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">Certinia PSA · Revenue Cloud · CPQ</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="section__tag">Case studies</span>
+          <h2 class="section__title">Real problems, <em>solved.</em></h2>
+          <p class="section__lead">Delivered for enterprise software and services companies. Client names are kept private.</p>
+        </div>
+
+        <div class="cases">
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Closed deal</li><li>Project</li><li>Tasks &amp; milestones</li><li>Budget</li><li>Resources</li></ol>
+            <span class="case__cat">Certinia PSA · Revenue Cloud · CPQ</span>
             <h3>Quote-to-project, fully automated</h3>
             <p><b>Problem:</b> every new deal meant hours of manual project setup, and missed steps caused billing errors later.</p>
-            <p><b>What we built:</b> an event-driven pipeline that turns a signed order into a complete Certinia project — chosen template, tasks, milestones, budget, team and resource requests — with a one-click retry tool when something fails.</p>
-            <p class="case__result">Result: projects are ready the moment a deal closes.</p>
-          </div>
-        </article>
+            <p><b>Built:</b> an event-driven pipeline that turns a signed order into a complete Certinia project — chosen template, tasks, milestones, budget, team and resource requests — with a one-click retry tool.</p>
+            <p class="case__result">Projects are ready the moment a deal closes.</p>
+          </article>
 
-        <article class="case reveal" style="--d:0.1s">
-          <div class="case__flow" aria-hidden="true">
-            <span>Project ready</span><i>→</i><span>Find free slots</span><i>→</i><span>Outlook invite</span><i>→</i><span>Zoom link</span><i>→</i><span>Track replies</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">Integration · Microsoft Graph · Zoom</span>
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Snapshot</li><li>Unlink safely</li><li>Rebuild</li><li>Restore</li><li>Verify</li></ol>
+            <span class="case__cat">Certinia PSA · Data remediation</span>
+            <h3>Stabilising a live PSA org in weeks</h3>
+            <p><b>Problem:</b> a consultancy-led rollout had stalled; live projects had broken templates, missing tasks and schedules out of sync.</p>
+            <p><b>Built:</b> repeatable, batch-safe repair runs that rebuilt projects, thousands of tasks and assignments, plus sign-off reports for the business.</p>
+            <p class="case__result">100+ projects rebuilt in production with zero logged hours lost.</p>
+          </article>
+
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Project</li><li>Calendar</li><li>Zoom link</li><li>Invite</li><li>Replies</li></ol>
+            <span class="case__cat">Integration · Microsoft Graph · Zoom</span>
             <h3>Kickoff Scheduler</h3>
-            <p><b>Problem:</b> project managers spent days emailing customers to book kickoff meetings, through a paid third-party tool.</p>
-            <p><b>What we built:</b> Salesforce books the kickoff straight into Outlook with a Zoom link, then tracks accepts, declines and reschedules on the project record.</p>
-            <p class="case__result">Result: replaced the third-party tool; kickoffs booked from inside Salesforce.</p>
-          </div>
-        </article>
+            <p><b>Problem:</b> project managers spent days emailing customers to book kickoffs, through a paid third-party tool.</p>
+            <p><b>Built:</b> Salesforce books the kickoff straight into Outlook with a Zoom link, then tracks accepts and declines on the project.</p>
+            <p class="case__result">Third-party tool replaced; kickoffs booked from Salesforce.</p>
+          </article>
 
-        <article class="case reveal">
-          <div class="case__flow" aria-hidden="true">
-            <span>100+ live projects</span><i>→</i><span>Rebuild</span><i>→</i><span>Keep logged time</span><i>→</i><span>Re-link schedules</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">Certinia PSA · Data migration</span>
-            <h3>Large-scale PSA data remediation</h3>
-            <p><b>Problem:</b> hundreds of live projects had broken templates, missing tasks and wrong schedules after a migration.</p>
-            <p><b>What we built:</b> repeatable, batch-safe repair runs that rebuilt projects, thousands of tasks and assignments — without losing a single hour of logged time — plus sign-off reports for the business.</p>
-            <p class="case__result">Result: 100+ projects rebuilt in production with no data loss.</p>
-          </div>
-        </article>
-
-        <article class="case reveal" style="--d:0.1s">
-          <div class="case__flow" aria-hidden="true">
-            <span>Case / deal</span><i>→</i><span>AI agent</span><i>→</i><span>Summary</span><i>→</i><span>Handoff doc</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">Agentforce · LLM · LWC</span>
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Case / deal</li><li>AI agent</li><li>Summary</li><li>Handoff doc</li></ol>
+            <span class="case__cat">Agentforce · LLM · LWC</span>
             <h3>Internal AI support agent</h3>
             <p><b>Problem:</b> support and delivery teams lost time reading long case histories and sales-to-services handoff notes.</p>
-            <p><b>What we built:</b> an AI agent inside Salesforce that summarises cases and produces handoff documents on demand.</p>
-            <p class="case__result">Result: context in seconds instead of scrolling through records.</p>
-          </div>
-        </article>
+            <p><b>Built:</b> an AI agent inside Salesforce that summarises cases and produces handoff documents on demand.</p>
+            <p class="case__result">Context in seconds instead of scrolling through records.</p>
+          </article>
 
-        <article class="case reveal">
-          <div class="case__flow" aria-hidden="true">
-            <span>Resource request</span><i>→</i><span>Assignment</span><i>→</i><span>Schedule</span><i>→</i><span>Notify consultant</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">Certinia PSA · Resource management</span>
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Resource request</li><li>Assignment</li><li>Schedule</li><li>Notify</li></ol>
+            <span class="case__cat">Certinia PSA · Resource management</span>
             <h3>Resource management that keeps up</h3>
             <p><b>Problem:</b> consultants weren't told about new assignments, and schedules drifted from the plan.</p>
-            <p><b>What we built:</b> assignment notifications, automatic linking of resource requests to project tasks, and schedule recalculation fixes.</p>
-            <p class="case__result">Result: the right person knows the moment they're staffed.</p>
-          </div>
-        </article>
+            <p><b>Built:</b> assignment notifications, automatic linking of resource requests to project tasks, and schedule recalculation fixes.</p>
+            <p class="case__result">The right person knows the moment they're staffed.</p>
+          </article>
 
-        <article class="case reveal" style="--d:0.1s">
-          <div class="case__flow" aria-hidden="true">
-            <span>Team A</span><i>+</i><span>Team B</span><i>+</i><span>Team C</span><i>→</i><span>Validated release</span>
-          </div>
-          <div class="case__body">
-            <span class="project__cat">DevOps · Gearset · Release management</span>
+          <article class="case reveal">
+            <ol class="case__path" aria-label="Flow"><li>Team A</li><li>Team B</li><li>Team C</li><li>Validated release</li></ol>
+            <span class="case__cat">DevOps · Gearset · Releases</span>
             <h3>Multi-team release engineering</h3>
             <p><b>Problem:</b> several teams shipping to one org kept overwriting each other's changes.</p>
-            <p><b>What we built:</b> a merge-and-validate release process with pre-production dry runs and safe test strategies.</p>
-            <p class="case__result">Result: clean releases without losing other teams' work.</p>
-          </div>
-        </article>
+            <p><b>Built:</b> a merge-and-validate release process with pre-production dry runs and safe test strategies.</p>
+            <p class="case__result">Clean releases without losing other teams' work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section section--alt" id="process">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="section__tag">How we work</span>
+          <h2 class="section__title">Simple, visible, <em>documented.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">01</span><h3>Free 20-min call</h3><p>We learn the problem and tell you honestly if we're the right fit.</p></li>
+          <li class="step reveal"><span class="step__n">02</span><h3>Fixed proposal in 48 hours</h3><p>Scope, price and timeline in writing. No surprises.</p></li>
+          <li class="step reveal"><span class="step__n">03</span><h3>Weekly demos</h3><p>Working software every week, in your sandbox.</p></li>
+          <li class="step reveal"><span class="step__n">04</span><h3>Handover with video</h3><p>Design notes, a runbook and a recorded walkthrough your team keeps.</p></li>
+        </ol>
       </div>
     </section>
 
     <!-- Beyond Salesforce -->
     <section class="section section--tight" id="ai-automation">
-      <div class="section__head reveal">
-        <span class="section__tag">03 — Beyond Salesforce</span>
-        <h2 class="section__title">AI automation for growing businesses</h2>
-        <p class="section__lead">The same engineering, sized for clinics, coaching centres, real-estate and retail.</p>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="section__tag">Beyond Salesforce</span>
+          <h2 class="section__title">AI automation for growing businesses</h2>
+          <p class="section__lead">The same engineering, sized for clinics, coaching centres, real estate and retail.</p>
+        </div>
+        <div class="mini">
+          <article class="mini__item reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+            <div><h3>WhatsApp lead follow-up</h3><p>Every enquiry gets an instant reply, is logged, and gets a reminder until someone responds.</p></div>
+          </article>
+          <article class="mini__item reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
+            <div><h3>Bookings &amp; reminders</h3><p>Booking apps with sign-in, slot selection and automatic reminders — we've built and run one live.</p></div>
+          </article>
+          <article class="mini__item reveal">
+            <span class="tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19V9M12 19V5M19 19v-7"/></svg></span>
+            <div><h3>AI assistants &amp; reports</h3><p>Bots that answer common questions, draft quotes and send a daily summary — on n8n, Workato or Power Automate.</p></div>
+          </article>
+        </div>
       </div>
-      <div class="cards">
-        <article class="card reveal" data-tilt>
-          <div class="card__icon">💬</div>
-          <h3>WhatsApp lead follow-up</h3>
-          <p>Every enquiry gets an instant reply, is logged in a sheet or CRM, and gets a reminder until someone responds.</p>
-        </article>
-        <article class="card reveal" data-tilt style="--d:0.1s">
-          <div class="card__icon">📅</div>
-          <h3>Bookings &amp; reminders</h3>
-          <p>Online booking apps with sign-in, seat or slot selection and automatic reminders — we've built and run one live.</p>
-        </article>
-        <article class="card reveal" data-tilt style="--d:0.2s">
-          <div class="card__icon">🤖</div>
-          <h3>AI assistants &amp; reports</h3>
-          <p>Bots that answer common questions, draft quotes and send a daily summary — built on n8n, Workato or Power Automate.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Process -->
-    <section class="section" id="process">
-      <div class="section__head reveal">
-        <span class="section__tag">04 — How we work</span>
-        <h2 class="section__title">Simple, visible, documented</h2>
-      </div>
-      <ol class="steps">
-        <li class="step reveal"><span class="step__n">1</span><h3>Free 30-min call</h3><p>We learn the problem and tell you honestly if we're the right fit.</p></li>
-        <li class="step reveal" style="--d:0.1s"><span class="step__n">2</span><h3>Fixed proposal in 48 hours</h3><p>Scope, price and timeline in writing. No surprises.</p></li>
-        <li class="step reveal" style="--d:0.2s"><span class="step__n">3</span><h3>Weekly demos</h3><p>You see working software every week, in your sandbox.</p></li>
-        <li class="step reveal" style="--d:0.3s"><span class="step__n">4</span><h3>Handover with video</h3><p>Design notes, a runbook and a recorded walkthrough your team keeps.</p></li>
-      </ol>
     </section>
 
     <!-- About -->
     <section class="section" id="about">
-      <div class="section__head reveal">
-        <span class="section__tag">05 — About</span>
-        <h2 class="section__title">Senior expertise, directly</h2>
-      </div>
-      <div class="about">
-        <p class="about__lead reveal">
-          NexForce AI was founded by <strong>Arjit Singh Parihar</strong>, a Salesforce
-          architect with 8+ years on the platform and 6+ years specialising in Certinia PSA.
-        </p>
-        <p class="reveal" style="--d:0.1s">
-          Arjit has delivered inside enterprise software, IT services and advertising teams —
-          project creation automation, resource management, large data repairs, integrations
-          and AI agents. When you work with NexForce AI, the person on the call is the person
-          who builds it.
-        </p>
-        <p class="reveal" style="--d:0.2s">
-          Based in India, working with teams in the US, UK, Europe and APAC, with overlap
-          in your business hours.
-        </p>
+      <div class="wrap about">
+        <div class="about__head reveal">
+          <span class="section__tag">About</span>
+          <h2 class="section__title">The person on the call is the person who <em>builds it.</em></h2>
+        </div>
+        <div class="about__body reveal">
+          <p class="about__lead">NexForce AI was founded by <strong>Arjit Singh Parihar</strong>, a Salesforce architect who has worked almost exclusively on Certinia PSA.</p>
+          <p>Arjit has delivered inside enterprise software, IT services and advertising teams — project creation automation, resource management, large data repairs, integrations and AI agents — and has collaborated with Certinia's own team on improving one of their tools.</p>
+          <p>Based in India, working with teams in the US, UK, Europe and APAC, with overlap in your business hours.</p>
+        </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section contact" id="contact">
-      <div class="contact__inner reveal">
-        <span class="section__tag">06 — Contact</span>
-        <h2 class="contact__title">Tell us what's <span class="gradient-text">slowing you down</span>.</h2>
-        <p class="contact__text">Book a free 20-minute call, or send a few lines about your org and the problem. We reply within one business day.</p>
-        <div class="hero__actions">
-          <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Book a free 20-min call</a>
-          <a href="mailto:arjitsp@nexforceai.com?subject=Project%20enquiry%20%E2%80%94%20NexForce%20AI" class="btn btn--ghost btn--lg">arjitsp@nexforceai.com</a>
-        </div>
-        <div class="contact__socials">
-          <a href="https://www.linkedin.com/in/arjit-singh-parihar-064686bb/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
-          <a href="https://github.com/Future-RC" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="cta__panel reveal">
+          <div class="cta__bars" aria-hidden="true"><i style="--s:0;--w:3"></i><i style="--s:2;--w:4"></i><i style="--s:5;--w:3"></i><i style="--s:7;--w:2"></i></div>
+          <span class="section__tag section__tag--light">Next step</span>
+          <h2 class="cta__title">Tell us what's slowing your PSA <em>down.</em></h2>
+          <p class="cta__text">Book a free 20-minute call, or send a few lines about your org and the problem. We reply within one business day.</p>
+          <div class="hero__actions">
+            <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--brand">Book a free 20-min call <span aria-hidden="true">→</span></a>
+            <a href="mailto:arjitsp@nexforceai.com?subject=Project%20enquiry%20%E2%80%94%20NexForce%20AI" class="btn btn--ghost-light">arjitsp@nexforceai.com</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> NexForce AI. Certinia PSA, Agentforce &amp; Revenue Cloud specialists.</p>
-    <p class="footer__note">Salesforce, Agentforce and Certinia are trademarks of their respective owners. NexForce AI is an independent consultancy.</p>
+    <div class="wrap footer__inner">
+      <a href="#home" class="logo logo--sm" aria-label="NexForce AI home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="lg-foot" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5A0A"/><stop offset="1" stop-color="#FFB21A"/></linearGradient></defs>
+          <rect width="40" height="40" rx="11" fill="url(#lg-foot)"/>
+          <path class="logo__n" d="M11 29V12l16 16V11" />
+          <path class="logo__arrow" d="M22 16l5-5 5 5" />
+        </svg>
+        <span class="logo__word">NexForce<span>AI</span></span>
+      </a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="health-check.html">Health Check</a>
+        <a href="https://www.linkedin.com/in/arjit-singh-parihar-064686bb/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Future-RC" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:arjitsp@nexforceai.com">Email</a>
+      </nav>
+      <p class="footer__note">© <span id="year">2026</span> NexForce AI · Salesforce, Agentforce and Certinia are trademarks of their respective owners. NexForce AI is an independent consultancy.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>

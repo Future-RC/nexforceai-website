@@ -10,46 +10,47 @@
   <meta property="og:description" content="Find out what's slowing your Certinia PSA down, in two weeks. The first week is free." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nexforceai.com/health-check.html" />
-  <meta property="og:image" content="https://nexforceai.com/assets/nexforceai-logo.webp" />
+  <meta property="og:image" content="https://nexforceai.com/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#F7F4EE" />
 
-  <link rel="icon" type="image/webp" href="assets/nexforceai-logo.webp" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <div class="bg" aria-hidden="true">
-    <div class="orb orb--1"></div>
-    <div class="orb orb--2"></div>
-    <div class="orb orb--3"></div>
-    <div class="grid-overlay"></div>
-  </div>
-  <div class="spotlight" aria-hidden="true"></div>
+<body class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo">
-        <span class="nav__logo-mark"></span>
-        NexForce<span class="accent">AI</span>
+    <div class="nav__inner wrap">
+      <a href="index.html" class="logo" aria-label="NexForce AI home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="lg-nav" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5A0A"/><stop offset="1" stop-color="#FFB21A"/></linearGradient></defs>
+          <rect width="40" height="40" rx="11" fill="url(#lg-nav)"/>
+          <path class="logo__n" d="M11 29V12l16 16V11" />
+          <path class="logo__arrow" d="M22 16l5-5 5 5" />
+        </svg>
+        <span class="logo__word">NexForce<span>AI</span></span>
       </a>
-      <nav class="nav__links" id="navLinks">
+      <nav class="nav__links" id="navLinks" aria-label="Main">
         <a href="#review">What we review</a>
         <a href="#deliverables">What you get</a>
         <a href="#faq">FAQ</a>
         <a href="index.html">Home</a>
-        <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="nav__cta js-book">Book a call</a>
+        <a href="https://calendar.app.google/Utxv48o1SsxWchDt6" target="_blank" rel="noopener" class="btn btn--dark btn--sm js-book">Book a call</a>
       </nav>
-      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="page-hero">
-      <p class="hero__eyebrow reveal">✦ Certinia PSA Health Check</p>
+      <p class="eyebrow"><span class="eyebrow__dot"></span>Certinia PSA Health Check</p>
       <h1 class="page-hero__title reveal" style="--d:0.1s">
         Find out what's slowing your PSA down — <span class="gradient-text">in two weeks.</span>
       </h1>
@@ -85,7 +86,7 @@
     <!-- What we review -->
     <section class="section" id="review">
       <div class="section__head reveal">
-        <span class="section__tag">01 — What we review</span>
+        <span class="section__tag">What we review</span>
         <h2 class="section__title">Seven areas, one clear picture</h2>
         <p class="section__lead">Read-only access to a full sandbox is all we need. Nothing changes in your org during the review.</p>
       </div>
@@ -103,7 +104,7 @@
     <!-- Deliverables -->
     <section class="section" id="deliverables">
       <div class="section__head reveal">
-        <span class="section__tag">02 — What you get</span>
+        <span class="section__tag">What you get</span>
         <h2 class="section__title">A plan your team can act on</h2>
       </div>
       <div class="offers">
@@ -133,7 +134,7 @@
     <!-- How it works -->
     <section class="section" id="process">
       <div class="section__head reveal">
-        <span class="section__tag">03 — How it works</span>
+        <span class="section__tag">How it works</span>
         <h2 class="section__title">Two weeks, start to finish</h2>
       </div>
       <ol class="steps">
@@ -147,7 +148,7 @@
     <!-- Why us -->
     <section class="section" id="about">
       <div class="section__head reveal">
-        <span class="section__tag">04 — Why NexForce AI</span>
+        <span class="section__tag">Why NexForce AI</span>
         <h2 class="section__title">Certinia is all we do</h2>
       </div>
       <ul class="proof">
@@ -162,7 +163,7 @@
     <!-- FAQ -->
     <section class="section" id="faq">
       <div class="section__head reveal">
-        <span class="section__tag">05 — FAQ</span>
+        <span class="section__tag">FAQ</span>
         <h2 class="section__title">Good questions</h2>
       </div>
       <div class="faq">
@@ -189,8 +190,23 @@
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> NexForce AI. Certinia PSA, Agentforce &amp; Revenue Cloud specialists.</p>
-    <p class="footer__note">Salesforce, Agentforce and Certinia are trademarks of their respective owners. NexForce AI is an independent consultancy.</p>
+    <div class="wrap footer__inner">
+      <a href="index.html" class="logo logo--sm" aria-label="NexForce AI home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="lg-foot" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5A0A"/><stop offset="1" stop-color="#FFB21A"/></linearGradient></defs>
+          <rect width="40" height="40" rx="11" fill="url(#lg-foot)"/>
+          <path class="logo__n" d="M11 29V12l16 16V11" />
+          <path class="logo__arrow" d="M22 16l5-5 5 5" />
+        </svg>
+        <span class="logo__word">NexForce<span>AI</span></span>
+      </a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="https://www.linkedin.com/in/arjit-singh-parihar-064686bb/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:arjitsp@nexforceai.com">Email</a>
+      </nav>
+      <p class="footer__note">© <span id="year">2026</span> NexForce AI · Salesforce, Agentforce and Certinia are trademarks of their respective owners. NexForce AI is an independent consultancy.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
